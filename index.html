@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>letxt.com - 简单 LaTeX 预览器</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <style>
+    body { margin:0; font-family: sans-serif; height:100vh; display:flex; flex-direction:column; }
+    header { background:#f0f0f0; padding:10px; text-align:center; font-weight:bold; }
+    .container { flex:1; display:flex; }
+    #editor { width:50%; height:100%; }
+    #preview { width:50%; padding:20px; overflow:auto; background:#fff; border-left:1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <header>letxt.com - LaTeX 公式实时预览（MVP demo）</header>
+  <div style="padding:10px; background:#f8f8f8; text-align:center;">
+  <button onclick="loadTemplate(1)">基本文章模板</button>
+  <button onclick="loadTemplate(2)">积分公式示例</button>
+  <button onclick="loadTemplate(3)">矩阵示例</button>
+</div>
+  <div class="container">
+    <div id="editor"></div>
+    <div id="preview"></div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
